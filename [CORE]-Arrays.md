@@ -1,4 +1,4 @@
-## Table of Contents
+# Table of Contents
 
 - [array_fill](#array_fill)
 - [array_clear](#array_clear)
