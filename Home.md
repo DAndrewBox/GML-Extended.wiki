@@ -1,13 +1,13 @@
 # GML-Extended
 > A GameMaker extension to complement GameMaker Studio 2.3+ built-in functions.
 
-### Table of Contents
-1. [Getting Started](./Getting-Started)
-2. [Documentation](#documentation)
+## Table of Contents
+1. [Getting Started](../Getting-Started)
+2. [Documentation](../Documentation)
 
 ---
 
-### Versioning & Compatibility
+## Versioning & Compatibility
 
 Any of the releases of this extension are compatible with GameMaker Studio from versions 2.3 to 2022.9 (Including 2022.x LTS). But the table below shows the compatibility of each release.
 
@@ -17,16 +17,16 @@ Any of the releases of this extension are compatible with GameMaker Studio from 
 
 ❌: Not compatible.
 
-| GameMaker Version | GML-Ext v1.0.0 | GML-Ext v1.1.x | GML-Ext v1.2.x | GML-Ext v1.3.x | GML-Ext v1.4.x |
-| ----------------: | :------------: | :------------: | :------------: | :------------: | :------------: |
-|      Studio 1.4.x |       ❌       |       ❌       |       ❌       |       ❌       |       ❌       |
-|    Studio 2 - 2.2 |       ❌       |       ❌       |       ❌       |       ❌       |       ❌       |
-|      Studio 2.3.x |       ✅       |      ✅\*      |       ❌       |       ❌       |       ❌       |
-|        2022.x LTS |       ✅       |      ✅\*      |       ❌       |       ❌       |       ❌       |
-|   2022.1 - 2022.9 |       ⚠️       |      ✅\*      |       ⚠️       |       ❌       |       ❌       |
-|           2022.11 |       ❌       |       ⚠️       |      ✅\*      |       ⚠️       |       ❌       |
-|   2023.1 - 2023.3 |       ❌       |       ⚠️       |       ✅       |      ✅\*      |       ⚠️       |
-|           2023.4+ |       ❌       |       ❌       |       ❌       |       ✅       |      ✅\*      |
+| GameMaker Version | GML-Ext v1.0.0 | GML-Ext v1.1.x | GML-Ext v1.2.x | GML-Ext v1.3.x | GML-Ext v1.4.x | GML-Ext v1.5.x |
+| ----------------: | :------------: | :------------: | :------------: | :------------: | :------------: | :------------: |
+|      Studio 1.4.x |       ❌       |       ❌       |       ❌       |       ❌       |       ❌       |       ❌       |
+|    Studio 2 - 2.2 |       ❌       |       ❌       |       ❌       |       ❌       |       ❌       |       ❌       |
+|      Studio 2.3.x |       ✅       |      ✅\*      |       ❌       |       ❌       |       ❌       |       ❌       |
+|        2022.x LTS |       ✅       |      ✅\*      |       ❌       |       ❌       |       ❌       |       ❌       |
+|   2022.1 - 2022.9 |       ⚠️       |      ✅\*      |       ⚠️       |       ❌       |       ❌       |       ❌       |
+|           2022.11 |       ❌       |       ⚠️       |      ✅\*      |       ⚠️       |       ❌       |       ❌       |
+|   2023.1 - 2023.3 |       ❌       |       ⚠️       |       ✅       |      ✅\*      |       ⚠️       |       ⚠️       |
+|           2023.4+ |       ❌       |       ❌       |       ❌       |       ✅       |       ✅       |      ✅\*      |
 
 There's also branches for each GameMaker version. You can find them in the [branches page](https://github.com/DAndrewBox/GML-Extended/branches), or by clicking the links below.
 
