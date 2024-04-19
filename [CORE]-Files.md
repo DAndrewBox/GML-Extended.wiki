@@ -116,14 +116,13 @@ Create a file with the contents of a struct. The filename must have the extensio
 ### Syntax
 
 ```js
-file_json_create(filename, struct, [iteration]);
+file_json_create(filename, struct);
 ```
 
 | Argument  |  Type   | Description                                                                                          |
 | :-------- | :-----: | :--------------------------------------------------------------------------------------------------- |
 | filename  | String  | The name of the file to create                                                                       |
 | struct    | Struct  | The struct to convert to .JSON                                                                       |
-| iteration | Integer | (Internal use. Do not use) The number of iterations to do. If not specified, it will do 1 iteration. |
 
 ### Returns
 
@@ -139,7 +138,7 @@ var _struct = {
   age: 30,
   city: "New York",
 };
-var _str = file2json("./my_file.json", _struct);
+var _str = file_json_create("./my_file.json", _struct);
 show_debug_message("File content: " + _str);
 ```
 
