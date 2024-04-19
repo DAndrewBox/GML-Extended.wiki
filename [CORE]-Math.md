@@ -9,6 +9,7 @@
 - [wrap](#wrap)
 - [random_linear](#random_linear)
 - [uuid_v4](#uuid_v4)
+- [percentage](#percentage)
 
 ---
 
