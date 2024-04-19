@@ -17,6 +17,7 @@ The documentation is also available inside the `Docs` folder of this repository 
 - [**Shortcuts**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Shortcuts.md)
 - [**Strings**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Strings.md)
 - [**Structs**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Structs.md)
+- [**Types**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Types.md)
 
 ## Optional Functions
 
@@ -30,11 +31,12 @@ The documentation is also available inside the `Docs` folder of this repository 
 - [**Instances & Events**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/Instances_and_Events.md)
 - [**Layers**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/Layers.md)
 - [**Time**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/Time.md)
+- [**GUI & Mouse**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/GUI.md)
 
 ## Experimental Functions
 
 > [!NOTE]
-> This are experimental functions that are still in development and are not recommended to use in production, these functions are subject to change and may be removed or implemented on another library in the future.
+> This are experimental functions that are still in development and are not recommended to use in production, these functions are subject to change and may be removed or implemented on another library in the future. Use at your own risk.
 
 - [**HTTP**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Experimental/HTTP.md)
 - [**Logger**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Experimental/Logger.md)
@@ -42,3 +44,5 @@ The documentation is also available inside the `Docs` folder of this repository 
 - [**Shaders**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Experimental/Shaders.md)
 - [**Sprites**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Experimental/Sprites.md)
 - [**Surfaces**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Experimental/Surfaces.md)
+- [**Colors**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Experimental/Colors.md)
+- [**Files**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Experimental/Files.md)
