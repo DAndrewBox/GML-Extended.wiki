@@ -10,9 +10,9 @@ The documentation is also available inside the `Docs` folder of this repository 
 > [!NOTE]
 > This are needed for the extension to work and must be always imported. Without these, the extension will not work.
 
-- [**Arrays**](../Docs/Core/Arrays.md)
-- [**Colors**](../Docs/Core/Colors.md)
-- [**Files**](../Docs/Core/Files.md)
+- [**Arrays**](./Docs/Core/Arrays.md)
+- [**Colors**](./Docs/Core/Colors.md)
+- [**Files**](./Docs/Core/Files.md)
 - [**Math**](../Docs/Core/Math.md)
 - [**Shortcuts**](../Docs/Core/Shortcuts.md)
 - [**Strings**](../Docs/Core/Strings.md)
