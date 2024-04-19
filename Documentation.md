@@ -10,35 +10,35 @@ The documentation is also available inside the `Docs` folder of this repository 
 > [!NOTE]
 > This are needed for the extension to work and must be always imported. Without these, the extension will not work.
 
-- [**Arrays**](./Docs/Core/Arrays.md)
-- [**Colors**](./Docs/Core/Colors.md)
-- [**Files**](./Docs/Core/Files.md)
-- [**Math**](../Docs/Core/Math.md)
-- [**Shortcuts**](../Docs/Core/Shortcuts.md)
-- [**Strings**](../Docs/Core/Strings.md)
-- [**Structs**](../Docs/Core/Structs.md)
+- [**Arrays**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Arrays.md)
+- [**Colors**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Colors.md)
+- [**Files**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Files.md)
+- [**Math**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Math.md)
+- [**Shortcuts**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Shortcuts.md)
+- [**Strings**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Strings.md)
+- [**Structs**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Structs.md)
 
 ## Optional Functions
 
 > [!NOTE]
 > This are optional functions that you can import into your projects only if you need them. You can import them all or just the ones you need.
 
-- [**Draw**](../Docs/Optional/Draw.md)
-- [**Ease**](../Docs/Optional/Ease.md)
-- [**Game**](../Docs/Optional/Game.md)
-- [**Images**](../Docs/Optional/Images.md)
-- [**Instances & Events**](../Docs/Optional/Instances_and_Events.md)
-- [**Layers**](../Docs/Optional/Layers.md)
-- [**Time**](../Docs/Optional/Time.md)
+- [**Draw**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/Draw.md)
+- [**Ease**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/Ease.md)
+- [**Game**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/Game.md)
+- [**Images**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/Images.md)
+- [**Instances & Events**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/Instances_and_Events.md)
+- [**Layers**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/Layers.md)
+- [**Time**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/Time.md)
 
 ## Experimental Functions
 
 > [!NOTE]
 > This are experimental functions that are still in development and are not recommended to use in production, these functions are subject to change and may be removed or implemented on another library in the future.
 
-- [**HTTP**](../Docs/Experimental/HTTP.md)
-- [**Logger**](../Docs/Experimental/Logger.md)
-- [**Server (TCP)**](../Docs/Experimental/ServerTCP.md)
-- [**Shaders**](../Docs/Experimental/Shaders.md)
-- [**Sprites**](../Docs/Experimental/Sprites.md)
-- [**Surfaces**](../Docs/Experimental/Surfaces.md)
+- [**HTTP**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Experimental/HTTP.md)
+- [**Logger**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Experimental/Logger.md)
+- [**Server (TCP)**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Experimental/ServerTCP.md)
+- [**Shaders**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Experimental/Shaders.md)
+- [**Sprites**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Experimental/Sprites.md)
+- [**Surfaces**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Experimental/Surfaces.md)
