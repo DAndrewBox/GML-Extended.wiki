@@ -11,7 +11,7 @@
 
 ## 🔧 Versioning & Compatibility
 
-Any of the releases of this extension are compatible with GameMaker Studio from versions 2.3 to 2022.9 (Including 2022.x LTS). But the table below shows the compatibility of each release.
+Almost every release of this extension is compatible with multiple GameMaker versions but could have some issues with built-in functions added later in development of th eextension or the engine. The table below shows the compatibility of each release.
 
 ✅: Fully compatible. (\*: Recommended for this version.)
 
