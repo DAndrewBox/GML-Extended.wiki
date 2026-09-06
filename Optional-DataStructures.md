@@ -12,7 +12,7 @@
 - [struct_read_buffer](#struct_read_buffer)
 
 > [!NOTE]
-> `get_size` and `contains` can also work on data structures when you pass the matching `ds_type_*` constant. See [Snippets](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Snippets.md).
+> `get_size` and `contains` can also work on data structures when you pass the matching `ds_type_*` constant. See [Snippets](Core-Snippets).
 
 ---
 

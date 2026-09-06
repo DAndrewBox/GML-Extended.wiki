@@ -4,8 +4,8 @@
 
 ## Table of Contents
 
-1. [🚀 Getting Started](./Getting-Started)
-2. [📚 Documentation](./Documentation)
+1. [🚀 Getting Started](Getting-Started)
+2. [📚 Documentation](Documentation)
 
 ---
 
