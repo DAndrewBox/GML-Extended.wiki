@@ -1,7 +1,7 @@
-# Documentation
+# 📚 Documentation
 
 > [!IMPORTANT]
-> **There's also an "Obsolete" folder with functions that are no longer needed or have been replaced by other functions**, these are kept for compatibility reasons you can still use them but they are not recommended to use in new projects. If you are using any of these functions, you should consider replacing them with the new ones. **Importing this folder is not recommended** if you are not using any of these functions and could break your project if you are using them.
+>**There's also an "Obsolete" folder with functions that are no longer needed or have been replaced by other functions**, these are kept for compatibility reasons you can still use them but they are not recommended to use in new projects. If you are using any of these functions, you should consider replacing them with the new ones. **Importing this folder is not recommended** if you are not using any of these functions and could break your project if you are using them.
 
 The documentation is also available inside the `Docs` folder of this repository for offline usage.
 
@@ -14,7 +14,7 @@ The documentation is also available inside the `Docs` folder of this repository 
 - [**Colors**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Colors.md)
 - [**Files**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Files.md)
 - [**Math**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Math.md)
-- [**Shortcuts**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Shortcuts.md)
+- [**Snippets**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Snippets.md)
 - [**Strings**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Strings.md)
 - [**Structs**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Structs.md)
 - [**Types**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Core/Types.md)
@@ -24,6 +24,7 @@ The documentation is also available inside the `Docs` folder of this repository 
 > [!NOTE]
 > This are optional functions that you can import into your projects only if you need them. You can import them all or just the ones you need.
 
+- [**Data Structures**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/DataStructures.md)
 - [**Draw**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/Draw.md)
 - [**Ease**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/Ease.md)
 - [**Game**](https://github.com/DAndrewBox/GML-Extended/blob/main/Docs/Optional/Game.md)
